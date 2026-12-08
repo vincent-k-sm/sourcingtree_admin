@@ -5,10 +5,10 @@
         <item>
             <title>1.2.14</title>
             <pubDate>Wed, 27 May 2026 20:47:59 +0900</pubDate>
-            <sparkle:version>162</sparkle:version>
+            <sparkle:version>163</sparkle:version>
             <sparkle:shortVersionString>1.2.14</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/vincent-k-sm/sourcingtree_admin/releases/download/launchbay-1.2.14-162/LaunchBay.zip" length="30890282" type="application/octet-stream" sparkle:edSignature="b+pBdGjaXCHoiPi9ktE/00pAQsRxwCkiE9vsE/zK4i1UCDP7OQZENJuLTvidEv96A7zuEH3m1oUP376EnB/tBQ=="/>
+            <enclosure url="https://github.com/vincent-k-sm/sourcingtree_admin/releases/download/launchbay-1.2.14-163/LaunchBay.zip" length="30890488" type="application/octet-stream" sparkle:edSignature="HdUK8czTqP/PiEtVXw8lfE82SApUezNOMB6DR+LyhAYmAtUsr9H4WCK+qjtprYpryHrogwx5TwATSamE38RoAw=="/>
         </item>
     </channel>
 </rss>
